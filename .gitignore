@@ -1,0 +1,7 @@
+target/
+out/
+.idea/
+*.iml
+.DS_Store
+# локальная конфигурация
+shortener.properties
